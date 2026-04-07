@@ -1,29 +1,32 @@
-# Expo Skia example
+# Skia Animation Showcase (Modernized)
 
-Use [`expo-router`](https://docs.expo.dev/router/introduction/) with [`@shopify/react-native-skia`](https://shopify.github.io/react-native-skia/) to build beautiful, high-performance graphics applications across web and native.
+This repository is a modernized implementation of the animations found in the [original Skia Animation Showcase](https://github.com/friyiajr/SkiaAnimationShowcase). It features high-performance React Native graphics powered by **@shopify/react-native-skia**, rebuilt to support the latest package versions and Expo SDKs.
 
-## Launch your own
+https://github.com/user-attachments/assets/ca788ec8-fb92-470e-a055-9a96bfa17b15
 
-[![Launch with Expo](https://github.com/expo/examples/blob/master/.gh-assets/launch.svg?raw=true)](https://launch.expo.dev/?github=https://github.com/expo/examples/tree/master/with-skia)
+##  Features
 
-## 🚀 How to use
+- **Up-to-Date Tech Stack:** Migrated to the latest versions of React Native, Expo, and Reanimated.
+- **Performance:** Leverages the Skia engine for hardware-accelerated 2D graphics.
+- **Diverse Examples:** Includes shaders, path morphing, and interactive touch interactions.
 
-```sh
-npx create-expo-app -e with-skia
-```
+##  Getting Started
 
-- Load Skia components with `React.lazy` to ensure they aren't loaded on the server.
-- Using a custom suspensy component in `components/async-skia.tsx` to suspend the UI on web until the Skia WASM is fetched and loaded. This ensures errors and pending states are handled in React.
-- A postinstall script copies the `canvaskit.wasm` file to the `public` folder for web support. This must be hosted to work on web, use `eas deploy` to push to production.
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/rohaan-sahu/skia-wobbly-circle/
+   cd skia-wobbly-circle
 
-## Deploy
+2. **Install dependencies**
+    ```bash
+    npm install
+    Run the app
 
-Deploy on all platforms with Expo Application Services (EAS).
+3. **Run the app**
+  ```bash
+    npx expo start
+  ```
 
-- Deploy the website: `npx eas-cli deploy` — [Learn more](https://docs.expo.dev/eas/hosting/get-started/)
-- Deploy on iOS and Android using: `npx eas-cli build` — [Learn more](https://expo.dev/eas)
 
-## 📝 Notes
-
-- [Expo Router: Docs](https://docs.expo.dev/router/introduction/)
-- [React Native Skia: Docs](https://shopify.github.io/react-native-skia/)
+## Credits
+Original animations and concepts by Dan's React-Native Lab. This version focuses on maintenance and compatibility with modern development environments.
